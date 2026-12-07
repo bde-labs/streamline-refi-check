@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "streamline-refi-check"
+dynamic = ["version"]
+description = "Recheck made-up FHA and VA streamline refinance packages for seasoning, net tangible benefit and VA recoupment with exact math."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["mortgage", "fha", "va-loan", "streamline-refinance", "irrrl", "net-tangible-benefit", "validation", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Office/Business :: Financial",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+streamline-refi-check = "streamline_refi_check.__main__:main_cli"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/streamline-refi-check"
+Repository = "https://github.com/bde-labs/streamline-refi-check"
+Issues = "https://github.com/bde-labs/streamline-refi-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["streamline_refi_check*"]
+
+[tool.setuptools.dynamic]
+version = { attr = "streamline_refi_check.__version__" }

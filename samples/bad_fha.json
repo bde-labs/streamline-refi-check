@@ -1,0 +1,76 @@
+{
+ "program": "fha",
+ "old_loan": {
+  "closing_date": "2026-03-08",
+  "first_payment_due": "2026-05-01",
+  "original_principal_incl_ufmip": "230000",
+  "upb_month_prior": "200000",
+  "interest_due": "900",
+  "late_charges": "0",
+  "escrow_shortage": "600",
+  "mip_due": "150",
+  "note_rate": "6.00",
+  "annual_mip_bps": 55,
+  "type": "fixed",
+  "remaining_term_months": 300,
+  "pi_payment_current": "1288.37",
+  "ufmip_paid": "3500"
+ },
+ "payments": [
+  {
+   "due_month": "2026-05",
+   "paid_on": "2026-05-05",
+   "amount_full": true
+  },
+  {
+   "due_month": "2026-06",
+   "paid_on": "2026-06-05",
+   "amount_full": true
+  },
+  {
+   "due_month": "2026-07",
+   "paid_on": "2026-07-05",
+   "amount_full": true
+  },
+  {
+   "due_month": "2026-08",
+   "paid_on": "2026-08-05",
+   "amount_full": true
+  },
+  {
+   "due_month": "2026-09",
+   "paid_on": "2026-09-05",
+   "amount_full": true
+  },
+  {
+   "due_month": "2026-10",
+   "paid_on": "2026-10-05",
+   "amount_full": true
+  }
+ ],
+ "new_loan": {
+  "case_number_date": "2026-10-31",
+  "note_date": "2026-12-15",
+  "first_payment_due": "2027-02-01",
+  "base_amount": "205000",
+  "note_rate": "5.25",
+  "annual_mip_bps": 55,
+  "type": "fixed",
+  "term_months": 276,
+  "occupancy": "primary"
+ },
+ "fees": [
+  {
+   "label": "Lender fees",
+   "amount": "2500.00",
+   "kind": "allowable"
+  }
+ ],
+ "ufmip_refund_month": 14,
+ "stated": {
+  "seasoned": true,
+  "ntb_pass": true,
+  "max_base_amount": "201650",
+  "verdict": true
+ }
+}
