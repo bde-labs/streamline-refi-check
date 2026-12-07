@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+set -u
+cd "$(dirname "$0")" || exit 1
+export PYTHONDONTWRITEBYTECODE=1
+fail=0
+python3 -B -m unittest discover -s tests -t . || fail=1
+python3 -B -m streamline_refi_check samples/clean_va.json >/dev/null 2>&1 || { echo "expected exit 0 for samples/clean_va.json"; fail=1; }
+python3 -B -m streamline_refi_check samples/bad_fha.json >/dev/null 2>&1
+[ $? -eq 1 ] || { echo "expected exit 1 for samples/bad_fha.json"; fail=1; }
+python3 -B -m streamline_refi_check samples/float.json >/dev/null 2>&1
+[ $? -eq 2 ] || { echo "expected exit 2 for samples/float.json"; fail=1; }
+python3 -B -m streamline_refi_check --bogus >/dev/null 2>&1
+[ $? -eq 2 ] || { echo "expected exit 2 for --bogus"; fail=1; }
+if [ $fail -eq 0 ]; then echo "check: ok"; else echo "check: FAILED"; fi
+exit $fail

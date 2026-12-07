@@ -1,0 +1,115 @@
+{
+ "program": "va",
+ "old_loan": {
+  "closing_date": "2026-03-08",
+  "first_payment_due": "2026-05-01",
+  "original_principal_incl_ufmip": "620000",
+  "upb_month_prior": "600000",
+  "interest_due": "0",
+  "late_charges": "0",
+  "escrow_shortage": "0",
+  "mip_due": "0",
+  "note_rate": "4.75",
+  "annual_mip_bps": 0,
+  "type": "fixed",
+  "remaining_term_months": 340,
+  "pi_payment_current": "3090.78"
+ },
+ "payments": [
+  {
+   "due_month": "2026-05",
+   "paid_on": "2026-05-05",
+   "amount_full": true
+  },
+  {
+   "due_month": "2026-06",
+   "paid_on": "2026-06-05",
+   "amount_full": true
+  },
+  {
+   "due_month": "2026-07",
+   "paid_on": "2026-07-05",
+   "amount_full": true
+  },
+  {
+   "due_month": "2026-08",
+   "paid_on": "2026-08-05",
+   "amount_full": true
+  },
+  {
+   "due_month": "2026-09",
+   "paid_on": "2026-09-05",
+   "amount_full": true
+  },
+  {
+   "due_month": "2026-10",
+   "paid_on": "2026-10-05",
+   "amount_full": true
+  }
+ ],
+ "new_loan": {
+  "note_date": "2026-12-10",
+  "first_payment_due": "2027-02-01",
+  "base_amount": "605000",
+  "note_rate": "4.00",
+  "type": "fixed",
+  "term_months": 360,
+  "financed_funding_fee": "3025",
+  "occupancy": "primary",
+  "ltv": "90.00"
+ },
+ "fees": [
+  {
+   "label": "Lender fees",
+   "amount": "6000.00",
+   "kind": "allowable"
+  },
+  {
+   "label": "Credit report",
+   "amount": "50.00",
+   "kind": "credit_report"
+  },
+  {
+   "label": "Appraisal",
+   "amount": "500.00",
+   "kind": "appraisal"
+  },
+  {
+   "label": "Discount points",
+   "amount": "386.49",
+   "kind": "discount_points"
+  },
+  {
+   "label": "VA funding fee",
+   "amount": "3025.00",
+   "kind": "funding_fee"
+  },
+  {
+   "label": "Per diem interest",
+   "amount": "120.55",
+   "kind": "per_diem_interest"
+  },
+  {
+   "label": "Escrow deposit",
+   "amount": "800.00",
+   "kind": "escrow"
+  },
+  {
+   "label": "Prepaid tax",
+   "amount": "450.00",
+   "kind": "prepaid_tax"
+  },
+  {
+   "label": "Prepaid insurance",
+   "amount": "600.00",
+   "kind": "prepaid_insurance"
+  }
+ ],
+ "stated": {
+  "seasoned": true,
+  "ntb_pass": true,
+  "recoup_months": "34.27",
+  "recoup_pass": true,
+  "verdict": true
+ }
+}
